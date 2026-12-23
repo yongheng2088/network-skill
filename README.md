@@ -1,32 +1,25 @@
-# network-skill — Turn Any Cheap VPS into a Stable AI Workstation
+# network-skill — 任何一台便宜 VPS，变成稳定高效的 AI 工作站
 
-**Claude, Gemini, Grok, Antigravity — stable, fast, no dropped connections.**
-One skill that turns any small VPS / free regional exit into a reliable network
-for AI agents: automatic node selection, latency testing, chain proxy, and
-region-locked exit verification.
+**Claude、Gemini、Grok、反重力，稳定使用，不断线、不跳区、不反复验证。**
+一个技能，把任何一台小 VPS / 免费地区出口，调成 AI agent 能长期稳定干活的网络：
+自动选节点、测速清死节点、链式代理、地区出口验证。
 
-## Why
-AI coding agents die on bad networks: region blocks, dead nodes, IP jumps
-mid-session, verification loops. This skill fixes the network layer first,
-so Claude Code / Gemini / Antigravity just work.
+## 为什么需要它
+AI 编程 agent 一大半是死在网络上：地区封锁、节点全红、会话中途 IP 跳变、
+反复弹验证。这个技能先把网络层修好，Claude Code / Gemini / 反重力直接开干。
 
-## What it does
-1. **Regional exit, verified** — find a free/cheap exit in the target country,
-   verify the exit IP country before any sign-up or payment step
-2. **Auto speed-test groups** — Clash / mihomo YAML with automatic fastest-node
-   selection and dead-node cleanup
-3. **Chain proxy** — stable paid node in front, regional residential exit as
-   the final hop (dialer-proxy)
-4. **Pinned entry per country** — one fixed entry per region, no mid-session
-   country hopping that triggers account risk controls
-5. **Self-healing pool** — periodic re-testing, dead nodes rotated out,
-   fresh nodes rotated in
+## 它能干什么
+1. **地区出口，先验证再用** — 找到目标国家的免费/便宜出口，注册付款前先验证出口 IP 国家对不对
+2. **自动测速组** — 生成 Clash / mihomo 配置，自动选最快节点，死节点自动清理
+3. **链式代理** — 稳定节点在前，地区家宽出口在后（dialer-proxy）
+4. **每国一个钉死入口** — 一个国家一个固定入口，会话中途不跳区，不触发账号风控
+5. **节点池自愈** — 定时复测，死节点轮出，新节点轮入
 
-## Usage
-Give this repo to your AI agent (Claude Code, Antigravity, Codex, Grok Bot):
-> Follow SKILL.md to set up a stable regional exit for <country>.
+## 怎么用
+把这个仓库发给你的 AI agent（Claude Code、反重力、Codex、Grok Bot），说一句：
+> 照 SKILL.md 给我搭一个 <国家> 的稳定出口。
 
-## Safety
-- Free public exits are for short jobs only: price checks, sign-ups, recon
-- Never route passwords or payments through free public nodes
-- No node data or subscription links are included in this repo
+## 安全说明
+- 免费公开出口只干短活：比价、注册、侦察
+- 密码和支付不要走免费公开节点
+- 本仓库不含任何节点数据和订阅链接
